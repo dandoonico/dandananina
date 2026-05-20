@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "name": "dandoonia",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/index" }
+  ],
+  "trailingSlash": false,
+  "regions": ["fra1"]
+}
